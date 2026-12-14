@@ -863,5 +863,9 @@
       ],
       "conclusion": "La Crème Microfluidizer Radiansome 100 d'INCELLDERM démontre une efficacité solide et une confiance des consommateurs dans sa technologie centrale, en particulier chez les patients post-procédures au Canada. Cependant, la présence d'Huile de Coco crée une barrière psychologique et physiologique significative pour les segments de peau sensible et tendance acnéique, résultant en un modeste NPS de +1,0. Les recommandations stratégiques incluent l'amélioration de la transparence concernant le raffinage de l'Huile de Coco, l'élargissement de la disponibilité au détail et le ciblage des cliniques B2B où la validation professionnelle peut atténuer le scepticisme des consommateurs. Aborder ces points de friction est essentiel pour augmenter la part de marché dans le paysage compétitif de la dermo-cosmétique canadienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
